@@ -1,0 +1,17 @@
+# Model files (too large for GitHub!)
+saved_summary_model/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
